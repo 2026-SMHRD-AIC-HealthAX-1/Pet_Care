@@ -99,8 +99,7 @@ public class UserService {
             return false;
         }
 
-        System.out.println(">>> 사용자가 입력한 비밀번호: [" + password + "]");
-        System.out.println(">>> DB에 저장된 실제 비밀번호: [" + user.getPw() + "]");
+    
 
         // 비밀번호 검증
         if (!user.getPw().equals(password)) {
